@@ -55,7 +55,7 @@ mark{color:#192f35;border-radius:3px;padding:1px 2px}mark.evidence{background:va
 </div><div class="footer"><span>English for Master · Week 10 · Original illustrative engineering data</span><span>02 / 09</span></div></section><section class="sheet" id="categories" data-page="3"><div class="pagecontent"><div class="letterhead"><div class="seal" aria-hidden="true">UoK</div><div class="brand">University of Kufa · Faculty of Engineering<span>Electrical Engineering Department · English for Master (MSc) · STUDENT HANDOUT</span></div></div><div class="kicker">5–13 minutes · 3 min mini-lesson + 4 min practice + 1 min debrief</div><h2>1 · Distinguish kinds of scientific statements</h2>
 <div class="tablewrap"><table><thead><tr><th style="width:24%">Type</th><th>How to recognise it</th><th>Electrical-engineering example</th></tr></thead><tbody>
 <tr><td><b>Observed result (O)</b></td><td>What the test or instrument recorded under named conditions.</td><td>At 80% load, Design B achieved 96.7% efficiency.</td></tr>
-<tr><td><b>Factual / checkable (F)</b></td><td>Testable against a specified dataset, method or source.</td><td>Standard test conditions (STC) for PV modules are 1000 W/m² irradiance and 25 °C cell temperature.</td></tr>
+<tr><td><b>Factual / checkable (F)</b></td><td>Testable against a specified dataset, method or source.</td><td>Standard test conditions (STC) for PV modules are 1000 W/m² irradiance, 25 °C cell temperature and the AM1.5G reference spectrum.</td></tr>
 <tr><td><b>Interpretation (I)</b></td><td>Meaning inferred from results; may be reasonable but needs scope.</td><td>The high-load measurements suggest an advantage for B in these tests.</td></tr>
 <tr><td><b>Opinion (P)</b></td><td>Personal judgement without an operational test criterion.</td><td>Design B is the more elegant topology.</td></tr>
 <tr><td><b>Unsupported cause (U)</b></td><td>Attributes a mechanism without measuring or controlling it.</td><td>The topology caused the efficiency gap.</td></tr>
@@ -67,7 +67,7 @@ mark{color:#192f35;border-radius:3px;padding:1px 2px}mark.evidence{background:va
 <tr><td>A1</td><td>Design A achieved 91.0% efficiency at 10% load.</td><td>_____</td></tr>
 <tr><td>A2</td><td>The PV data description specifies measurements over five days.</td><td>_____</td></tr>
 <tr><td>A3</td><td>The proposed controller is an attractive solution for industrial drives.</td><td>_____</td></tr>
-<tr><td>A4</td><td>The 1.2 kW gap at 14:00 suggests that the simulation overestimates midday output on these days.</td><td>_____</td></tr>
+<tr><td>A4</td><td>The 1.2 kW gap at 14:00 suggests that the simulation overestimated the mean measured output at that time.</td><td>_____</td></tr>
 <tr><td>A5</td><td>Because the inverter was poorly designed, the PV output fell at 14:00.</td><td>_____</td></tr>
 <tr><td>A6</td><td>In one step-response test, overshoot decreased from 12% to 8%.</td><td>_____</td></tr>
 </tbody></table></div>
@@ -121,12 +121,12 @@ mark{color:#192f35;border-radius:3px;padding:1px 2px}mark.evidence{background:va
 </div><div class="footer"><span>English for Master · Week 10 · Original illustrative engineering data</span><span>06 / 09</span></div></section><section class="sheet" id="model" data-page="7"><div class="pagecontent"><div class="letterhead"><div class="seal" aria-hidden="true">UoK</div><div class="brand">University of Kufa · Faculty of Engineering<span>Electrical Engineering Department · English for Master (MSc) · STUDENT HANDOUT</span></div></div><div class="kicker">38–44 minutes · 3 min walkthrough + 2 min annotation + 1 min feedback</div><h2>5 · Before / After: an evidence-led thesis paragraph</h2>
 <p><b>Source data (illustrative):</b> one prototype of Design A and one of Design B. Efficiencies A/B: 10% load 91.0/86.5%; 80% load 96.0/96.7%; 100% load 95.1/96.3%. No power-loss breakdown and no prototype repeatability data.</p>
 <div class="grid2"><div class="card"><h3>Before · fluent but unjustified</h3><p>Design B clearly offers superior performance. At 80% load, its efficiency was 96.7%, compared with 96.0% for Design A, and it was also more efficient at 100% load. <b>Therefore</b>, the proposed topology significantly reduces conduction losses and ensures more reliable operation. These findings demonstrate that Design B should be adopted in future grid-connected converters.</p></div>
-<div class="card"><h3>After · calibrated Results / Discussion</h3><p>At 80% and 100% load, Design B showed higher efficiency than Design A: 96.7% versus 96.0% and 96.3% versus 95.1%, respectively. <b>However</b>, Design A was more efficient at 10% load (91.0% versus 86.5%). <b>Thus</b>, the observed advantage depended on the tested load. Because only one prototype of each design was assessed and losses were not measured separately, these results neither identify the mechanism nor allow between-unit variability to be estimated.</p></div></div>
+<div class="card"><h3>After · calibrated Results / Discussion</h3><p>At 80% and 100% load, Design B showed higher efficiency than Design A: 96.7% versus 96.0% (0.7 percentage points) and 96.3% versus 95.1% (1.2 percentage points), respectively. <b>However</b>, Design A was more efficient at 10% load (91.0% versus 86.5%). <b>Thus</b>, the observed advantage depended on the tested load. Because only one prototype of each design was assessed and losses were not measured separately, these results neither identify the mechanism nor allow between-unit variability to be estimated.</p></div></div>
 <h3>Five editorial decisions</h3>
 <div class="tablewrap"><table><thead><tr><th style="width:9%">#</th><th style="width:40%">Problem</th><th>Correction</th></tr></thead><tbody>
 <tr><td>1</td><td><i>clearly / superior</i></td><td>Report efficiency and operating condition.</td></tr>
 <tr><td>2</td><td>10% load result, where A was higher, omitted</td><td>Include 10%, 80%, and 100% tested rows.</td></tr>
-<tr><td>3</td><td><i>significantly</i> lacked a statistical test</td><td>Provide numerical percentage-point differences.</td></tr>
+<tr><td>3</td><td><i>significantly</i> lacked a statistical test</td><td>Report the 0.7- and 1.2-percentage-point differences instead.</td></tr>
 <tr><td>4</td><td><i>therefore</i> asserted an unmeasured loss mechanism</td><td>State load-dependent pattern; do not infer topology mechanism.</td></tr>
 <tr><td>5</td><td>Reliability and adoption claims without repeatability data</td><td>Give the one-prototype and loss-measurement limitations.</td></tr>
 </tbody></table></div>
